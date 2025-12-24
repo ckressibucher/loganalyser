@@ -1,0 +1,53 @@
+# Binaries
+loganalyser
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+coverage.out
+coverage.html
+*.coverprofile
+
+# Conventional output of pipelines
+/out/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# User-specific pipeline configs; example inputs
+my_pipelines/
+/examples/
+
+# Build artifacts
+dist/
+build/
+bin/
+
+# Cursor rules (legacy - deprecated)
+.cursorrules
+
