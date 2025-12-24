@@ -296,4 +296,3 @@ func TestStatsAggregatorEmptyInput(t *testing.T) {
 		t.Fatalf("Expected 0 records, got %d", len(results))
 	}
 }
-

@@ -376,10 +376,10 @@ func TestHTMLChartReporterBoxplotWithOutliers(t *testing.T) {
 	outputFile := filepath.Join(tmpDir, "test_boxplot_outliers.html")
 
 	reporter, err := NewHTMLChartReporter(map[string]interface{}{
-		"output":       outputFile,
-		"chart_type":   "boxplot",
-		"title":        "Test Boxplot with Outliers",
-		"x_axis":       "window_start",
+		"output":        outputFile,
+		"chart_type":    "boxplot",
+		"title":         "Test Boxplot with Outliers",
+		"x_axis":        "window_start",
 		"show_outliers": true,
 	})
 	if err != nil {
@@ -480,8 +480,8 @@ func TestHTMLChartReporterBoxplotNoOutliersField(t *testing.T) {
 	outputFile := filepath.Join(tmpDir, "test_boxplot_no_outliers_field.html")
 
 	reporter, err := NewHTMLChartReporter(map[string]interface{}{
-		"output":       outputFile,
-		"chart_type":   "boxplot",
+		"output":        outputFile,
+		"chart_type":    "boxplot",
 		"show_outliers": true,
 	})
 	if err != nil {
@@ -521,8 +521,8 @@ func TestHTMLChartReporterBoxplotEmptyOutliers(t *testing.T) {
 	outputFile := filepath.Join(tmpDir, "test_boxplot_empty_outliers.html")
 
 	reporter, err := NewHTMLChartReporter(map[string]interface{}{
-		"output":       outputFile,
-		"chart_type":   "boxplot",
+		"output":        outputFile,
+		"chart_type":    "boxplot",
 		"show_outliers": true,
 	})
 	if err != nil {
@@ -560,4 +560,3 @@ func TestHTMLChartReporterBoxplotEmptyOutliers(t *testing.T) {
 func contains(s, substr string) bool {
 	return strings.Contains(s, substr)
 }
-

@@ -2,9 +2,10 @@ package splitters
 
 import (
 	"bufio"
-	"github.com/ckressibucher/loganalyser/internal/types"
 	"io"
 	"strings"
+
+	"github.com/ckressibucher/loganalyser/internal/types"
 )
 
 // BlankLineSplitter splits input by blank lines (one or more consecutive empty lines)
