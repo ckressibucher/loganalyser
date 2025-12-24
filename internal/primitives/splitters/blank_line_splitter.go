@@ -22,12 +22,12 @@ func NewBlankLineSplitter(reader io.Reader, config map[string]interface{}) (*Bla
 		preserveEmptyLines: false,
 	}
 
-	if min, ok := config["min_blank_lines"].(int64); ok {
-		bls.minBlankLines = int(min)
+	if value, ok := config["min_blank_lines"].(int64); ok {
+		bls.minBlankLines = int(value)
 	}
 
-	if preserve, ok := config["preserve_empty_lines"].(bool); ok {
-		bls.preserveEmptyLines = preserve
+	if value, ok := config["preserve_empty_lines"].(bool); ok {
+		bls.preserveEmptyLines = value
 	}
 
 	return bls, nil
